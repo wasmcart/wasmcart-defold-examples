@@ -561,6 +561,52 @@ And in the pack step, **`--width`/`--height` are not optional**: the window
 sizes itself from the manifest, so a cart that omits them opens at the 1280x720
 default while the engine renders at its own resolution.
 
+## Building the same project natively
+
+A game here is an ordinary Defold 1.14.0 project. The cart engine replaces
+only Defold's platform layer (window, input, OS calls, audio, save, resource
+mount), and games call no wasmcart-specific Lua API. So upstream Defold
+bundles the same source as a native game, with no WebAssembly in it, on
+upstream's own prebuilt engine:
+
+```bash
+java -jar ~/.cache/wasmcart-defold/bob-a81dbb0478e8b73931dc2d671563204f6ac0ef82.jar \
+    --root breakout --platform x86_64-linux --architectures x86_64-linux \
+    --archive --variant release --bundle-output native-out \
+    resolve distclean build bundle
+# -> native-out/breakout/breakout.x86_64 + game.{arci,arcd,dmanifest,projectc}
+```
+
+The editor's Project > Bundle does the same. Other targets take their
+Defold names (`x86_64-win32`, `arm64-macos`, `arm64-android`, ...). This
+was checked on `breakout`: the Linux bundle boots as Defold 1.14.0 and runs
+the game. Use `--variant debug` to see the engine and script logs.
+
+What differs from the cart build:
+
+- **Use Defold 1.14.0** (the jar above, or editor 1.14.0), the release the
+  cart engine is.
+- **Leave out `--platform wasm-web` and `--use-uncompressed-lua-source`.**
+  Both exist for the cart only; a native build compiles Lua bytecode for its
+  own target.
+- **Swap cart extensions back.** A `cartExtensions` stand-in (such as
+  `cart-ext/pointer_lock`, which replaces `defold-pointer-lock`) and a
+  `skipExtensions` entry only apply to the cart. A native build uses the
+  original dependency.
+- **C++ native extensions** go through Defold's Extender (its build server,
+  or a self-hosted one), not the wasmcart-defold SDK. An extension written
+  only for HTML5 needs a native code path.
+- **The showcase games** build from their pinned upstream source plus what
+  `tools/build-cart.mjs` adds: the 1.14 API migration and the game's
+  `patches/`. Build natively from that migrated source, not the pristine
+  fetch.
+- **Behaviour.** The cart gets exactly 1/60 s per host frame; a native
+  build's `dt` follows the display. `sys.save` writes to a file instead of
+  the cart's save block. The window size comes from `game.project`, not
+  the host's preferred size. The renderer is native OpenGL or Vulkan
+  instead of the cart's GL or WebGPU. Game logic that assumes 60 Hz is the
+  likeliest to drift.
+
 ## Testing a cart
 
 Playing one is covered above. For development, a cart can also be stepped a
