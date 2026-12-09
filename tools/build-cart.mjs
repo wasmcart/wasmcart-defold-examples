@@ -150,7 +150,17 @@ function tryBob(cwd, ...a) {
 }
 
 let PACK = [path.join(HERE, '../wasmcart/bin/wasmcart-pack.js'), path.join(HERE, 'node_modules/wasmcart/bin/wasmcart-pack.js')].find(p => fs.existsSync(p));
-const pack = PACK ? (...a) => run(process.execPath, [PACK, ...a], { stdio: 'ignore' }) : (...a) => run('npx', ['--yes', 'wasmcart', 'pack', ...a], { stdio: 'ignore' });
+// The packer's own output is shown: its warnings (a picture of the wrong
+// shape, say), its errors, and after a pack its checklist of what the cart
+// still lacks (art, title, description, author; wasmcart 0.47.0 or later).
+function pack(...a) {
+  try {
+    if (PACK) run(process.execPath, [PACK, ...a]);
+    else run('npx', ['--yes', 'wasmcart', 'pack', ...a]);
+  } catch {
+    fail('the packer failed; its message is above');
+  }
+}
 
 // --- version -----------------------------------------------------------------
 // Every cart carries THIS repo's version, games/<id> included: a release here
@@ -401,6 +411,21 @@ if (fs.existsSync(artSrc)) {
   fs.cpSync(artSrc, artStage, { recursive: true });
   const shot = path.join(HERE, 'docs/screenshots', `${name}.png`);
   if (fs.existsSync(shot)) fs.copyFileSync(shot, path.join(artStage, 'screenshot.png'));
+  // A project copied from an example brings that example's art.json, whose
+  // "screenshot.png" was the example's docs screenshot. Say so here, since
+  // the packer can only say the file is missing.
+  const artJson = path.join(artStage, 'art.json');
+  if (fs.existsSync(artJson)) {
+    let spec;
+    try { spec = JSON.parse(fs.readFileSync(artJson, 'utf8')); } catch (e) { fail(`${path.join(artSrc, 'art.json')}: ${e.message}`); }
+    const named = [...['icon', 'cover', 'background', 'logo', 'title'].map(k => spec[k]), ...(Array.isArray(spec.screenshots) ? spec.screenshots.map(e => e && e.path) : [])].filter(p => typeof p === 'string');
+    const missing = named.filter(p => !fs.existsSync(path.join(artStage, p)));
+    if (missing.length) {
+      fail(`${path.join(artSrc, 'art.json')} names ${missing.join(', ')}, not in ${artSrc}` +
+        (missing.includes('screenshot.png') ? ` ("screenshot.png" is docs/screenshots/${name}.png, which does not exist)` : '') +
+        `. If this art came with a copied example, replace it with the game's own: see AGENTS.md, "Art".`);
+    }
+  }
   meta.push('--art', artStage);
 }
 // --controls [] (a touch-only game) is the empty list, which the packer

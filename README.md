@@ -43,6 +43,7 @@ mkdir -p engine && for f in dmengine_wasmcart.wasm dmengine_wasmcart_dual.wasm; 
   curl -fLo engine/$f https://github.com/wasmcart/wasmcart-defold/releases/download/$TAG/$f
 done
 cp -r breakout my-game                     # edit my-game/main/main.script
+rm -r my-game/art                          # Breakout's pictures; make your own (below)
 ENGINE_DIR=$PWD/engine ./build-cart.sh my-game   # -> my-game/my-game.wasc
 npx wasmcart my-game/my-game.wasc
 ```
@@ -54,6 +55,22 @@ builds the content with bob and packs it with the prebuilt engine into one
 dual GL and WebGPU cart. A project made in the Defold editor builds the same
 way, `ENGINE_DIR=$PWD/engine ./build-cart.sh /path/to/project`; use editor
 1.14.0, the Defold release the engine is.
+
+Before the cart goes to players, give it what a launcher shows. A cart
+carries its own pictures, and without them it is a blank tile everywhere:
+
+- `my-game/game.json`: under `"manifest"`, the `title`, a `description`, the
+  `author` and `controls` (the pad parts the game reads).
+- `my-game/art/`: an `icon.png` (square, 512 x 512), a `cover.png` (portrait
+  2:3, 600 x 900 or more, the game's name on it) and three to six
+  `screenshot-N.png` of real play, taken from the cart itself
+  (`npx wasmcart my-game/my-game.wasc --frames 600 --shot my-game/art/screenshot-1.png`).
+  Sizes and the rest of the set are in wasmcart's
+  [art guide](https://github.com/wasmcart/wasmcart/blob/main/docs/art.md).
+- Build again, then `npx wasmcart check my-game/my-game.wasc` lists what the
+  cart still lacks; `build-cart.sh` prints the same checklist after each pack.
+
+[AGENTS.md](AGENTS.md) is the whole loop as a checklist, for an agent making a cart.
 
 A project with C++ native extensions also needs the wasmcart-defold SDK; see
 [Building an example](#building-an-example).
