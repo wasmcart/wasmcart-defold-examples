@@ -1,9 +1,21 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.png",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "play.png",
-      "label": "The cleared screen of the first fixture"
+      "path": "screenshot-1.png",
+      "label": "The whole cart: Defold clearing the screen to blue every frame"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "The first frame the engine draws"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "Ten seconds in, still blue"
     }
   ]
 }

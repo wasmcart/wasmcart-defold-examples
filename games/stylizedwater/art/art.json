@@ -1,9 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "Stylized water around floating objects under a cloudy sky"
+      "path": "screenshot-1.png",
+      "label": "Waves rolling round a dark pillar, catching the light"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "Looking down on the pillar from high above the swell"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "From below the surface: the pillar against the sky and clouds"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "The water seen from underneath, the pillar breaking through"
     }
   ]
 }

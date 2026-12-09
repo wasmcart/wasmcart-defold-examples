@@ -2,6 +2,7 @@
   "manifest": {
     "title": "Particles",
     "description": "Particle effects with state callbacks.",
+    "author": "Luis Montes",
     "controls": []
   }
 }

@@ -525,11 +525,13 @@ It also gives every cart what a launcher shows before running it: the
 project's `game.json` `"manifest"` (`title`, `description`, `author` and
 `controls`, the pad parts the game reads) goes into the cart's manifest,
 and the project's `art/` folder is packed as its pictures (`art.json`
-names a cover, a logo and a title screen where there are ones, and the
-screenshots; `screenshot.png` there is the README's own
-`docs/screenshots/<name>.png`, copied in at pack time). The covers and
-logos are made by `tools/make-art.mjs` from the cart's screenshots and the
-game's own title logo, and committed, so a build needs nothing more.
+names the icon, cover, background, logo, title screen and labelled
+screenshots). Every example's pictures come from its own running cart:
+`tools/capture-example-art.mjs` (the examples) and `games/capture-art.mjs`
+(the games) play each cart on a romdev server and take its title, its
+screenshots and larger frames, and `tools/make-example-art.mjs` and
+`games/make-art.mjs` cut the key art from those frames with the game's own
+logo or font. The results are committed, so a build needs nothing more.
 
 Two things it does beyond that, both for the showcase games:
 

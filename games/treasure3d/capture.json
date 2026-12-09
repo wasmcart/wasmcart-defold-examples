@@ -1,0 +1,88 @@
+{
+ "runs": [
+  {
+   "name": "key",
+   "width": 3840,
+   "height": 2400,
+   "frames": 730,
+   "input": [
+    {
+     "from": 60,
+     "to": 64,
+     "pointer": {
+      "x": 0.5,
+      "y": 0.5,
+      "left": true
+     }
+    },
+    {
+     "from": 64,
+     "to": 70,
+     "pointer": {
+      "x": 0.5,
+      "y": 0.5
+     }
+    },
+    {
+     "from": 230,
+     "to": 234,
+     "keys": [
+      "d"
+     ]
+    }
+   ],
+   "shots": {
+    "key-a": 40,
+    "key-b": 200,
+    "key-c": 330,
+    "key-d": 430,
+    "key-e": 500,
+    "key-f": 560,
+    "key-g": 640,
+    "key-h": 720
+   }
+  },
+  {
+   "name": "play",
+   "width": 1280,
+   "height": 800,
+   "frames": 730,
+   "input": [
+    {
+     "from": 60,
+     "to": 64,
+     "pointer": {
+      "x": 0.5,
+      "y": 0.5,
+      "left": true
+     }
+    },
+    {
+     "from": 64,
+     "to": 70,
+     "pointer": {
+      "x": 0.5,
+      "y": 0.5
+     }
+    },
+    {
+     "from": 230,
+     "to": 234,
+     "keys": [
+      "d"
+     ]
+    }
+   ],
+   "shots": {
+    "play-a": 40,
+    "play-b": 200,
+    "play-c": 330,
+    "play-d": 430,
+    "play-e": 500,
+    "play-f": 560,
+    "play-g": 640,
+    "play-h": 720
+   }
+  }
+ ]
+}

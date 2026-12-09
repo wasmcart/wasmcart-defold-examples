@@ -1,9 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "The roller coaster and ferris wheel on the playroom floor"
+      "path": "screenshot-1.png",
+      "label": "The coaster on its play mat: a ferris wheel, a loop and track over the toy blocks"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "Orbiting the camera round the xylophone and the building blocks"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "Close in under the ferris wheel among the wooden blocks"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "The whole set from across the room"
     }
   ]
 }

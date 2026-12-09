@@ -1,15 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.png",
   "logo": "logo.png",
   "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "A zone of the shooter, with bombs, score and zone along the bottom"
+      "path": "screenshot-1.png",
+      "label": "A bomb bursts against the rocket launchers in zone 2"
     },
     {
-      "path": "play.png",
-      "label": "Zone 2: rockets on the ground ahead"
+      "path": "screenshot-2.png",
+      "label": "Zone 1: the trooper under the gateway, the mothership overhead"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "Zone 3: jumping the gun turret between two pylons"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "Shrapnel flies as the trooper drops into the trench"
     }
   ]
 }

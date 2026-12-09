@@ -2,6 +2,7 @@
   "manifest": {
     "title": "Proxy Test",
     "description": "Loads a collection proxy and confirms it initialised.",
+    "author": "Luis Montes",
     "controls": []
   }
 }

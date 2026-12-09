@@ -1,14 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
   "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "Merging cars on the getaway road"
+      "path": "screenshot-1.png",
+      "label": "Swerving away from the police at 58 km/h"
     },
     {
-      "path": "play.png",
-      "label": "A run starting, the police behind"
+      "path": "screenshot-2.png",
+      "label": "Flooring it to 67 km/h with a squad car on the tail"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "One merge made, and the police pull alongside"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "Busted: the squad car rams the getaway car"
     }
   ]
 }

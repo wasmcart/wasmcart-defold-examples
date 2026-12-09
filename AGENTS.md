@@ -77,9 +77,8 @@ without them is a blank tile. Full guide:
 - Icon, cover, background and logo are drawn or rendered art, made from the
   game's own assets and look. `node tools/make-art.mjs my-game` (ImageMagick 7)
   draws a `cover.png` from `art/play.png` with the game's name on it.
-- The examples' art.json files name a `screenshot.png` that is
-  `docs/screenshots/<name>.png`, copied in at pack time. A copied example's
-  `art/` is that example's: delete it and make the game's own. Never commit
+- A copied example's `art/` is that example's: delete it and make the
+  game's own. Never commit
   placeholder images: whatever is in `art/` ships.
 
 ## A cart is not done until

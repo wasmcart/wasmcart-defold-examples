@@ -2,6 +2,7 @@
   "manifest": {
     "title": "Breakout",
     "description": "Paddle, ball, 50 bricks, lives and scoring: the starter game of wasmcart-defold-examples.",
+    "author": "Luis Montes",
     "controls": [
       "dpad",
       "left_stick",

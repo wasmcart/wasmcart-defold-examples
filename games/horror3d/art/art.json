@@ -1,9 +1,21 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "A cross-shaped gravestone in the dark forest"
+      "path": "screenshot-1.png",
+      "label": "A lone gravestone among dead trees, lit by the flashlight"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "Walking up to the gravestone in the dark"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "A drawing pinned to the stone: a figure among the trees"
     }
   ]
 }

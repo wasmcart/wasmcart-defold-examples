@@ -1,9 +1,21 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.png",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "play.png",
-      "label": "inputtest reporting the gamepad"
+      "path": "screenshot-1.png",
+      "label": "Every pad button pressed in turn: 37 distinct actions, 12 releases"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "The face buttons: each press and release logged, a square for each"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "The d-pad: two rows of squares for the actions seen"
     }
   ]
 }

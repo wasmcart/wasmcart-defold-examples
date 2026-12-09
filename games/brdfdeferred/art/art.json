@@ -1,9 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "The deferred-rendered interior"
+      "path": "screenshot-1.jpg",
+      "label": "The hallway under its ceiling light, deferred lighting on plaster and wood"
+    },
+    {
+      "path": "screenshot-2.jpg",
+      "label": "Through a doorway into a colder, brighter room"
+    },
+    {
+      "path": "screenshot-3.jpg",
+      "label": "A shadow falling across the cracked wall"
+    },
+    {
+      "path": "screenshot-4.jpg",
+      "label": "The end of the hall and a door left ajar"
     }
   ]
 }

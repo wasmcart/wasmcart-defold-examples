@@ -1,15 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.png",
   "logo": "logo.png",
   "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "Inside the patient: antibodies in the maze, the inventory on the right"
+      "path": "screenshot-1.png",
+      "label": "Area 1: blasting the antibodies that swarm the maze"
     },
     {
-      "path": "play.png",
-      "label": "Area 1, health 9 of 9"
+      "path": "screenshot-2.png",
+      "label": "Area 2: a close fight in a narrow passage"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "An antibody blocks the way between two walls"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "Entering area 2, health 8 of 9"
     }
   ]
 }

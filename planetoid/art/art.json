@@ -1,15 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.png",
   "logo": "logo.png",
   "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "The ship over the scrolling terrain, with the radar strip along the top"
+      "path": "screenshot-1.png",
+      "label": "Laser fire streaking toward a pair of landers"
     },
     {
-      "path": "play.png",
-      "label": "The start of a wave, the radar above"
+      "path": "screenshot-2.png",
+      "label": "Two landers drifting over the mountains as the ship fires"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "A lander bursting apart in a shower of debris"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "A long laser beam across the planet surface"
     }
   ]
 }

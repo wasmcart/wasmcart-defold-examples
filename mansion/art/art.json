@@ -1,15 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.png",
   "logo": "logo.png",
   "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "A room of the haunted house, with the inventory and the fear meter"
+      "path": "screenshot-1.png",
+      "label": "The Writing Room: desks, lamps and a cabinet to search"
     },
     {
-      "path": "play.png",
-      "label": "The drawing room, where the game begins"
+      "path": "screenshot-2.png",
+      "label": "The way out of the Drawing Room is locked"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "Looking at a pot plant in the Drawing Room"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "A wooden crate in the Writing Room, nailed shut"
     }
   ]
 }

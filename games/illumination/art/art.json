@@ -1,9 +1,29 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "A lit room of the Illumination demo scene"
+      "path": "screenshot-1.png",
+      "label": "Midday over the plaza: the paved path, the block tower and the checkerboard"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "Sunset turns the paving and the stone pillars to copper"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "Dawn: the first light on the path"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "Night: the checkerboard lit by coloured point lights"
+    },
+    {
+      "path": "screenshot-5.png",
+      "label": "After dark, the tower glowing beside the lit floor"
     }
   ]
 }

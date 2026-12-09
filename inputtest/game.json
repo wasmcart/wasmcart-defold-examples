@@ -2,6 +2,7 @@
   "manifest": {
     "title": "Input Test",
     "description": "Every input a Defold cart can receive, reported live: each gamepad button checked by identity, keys, mouse and touch.",
+    "author": "Luis Montes",
     "controls": [
       "dpad",
       "a",

@@ -1,9 +1,25 @@
 {
+  "icon": "icon.png",
   "cover": "cover.png",
+  "background": "background.jpg",
+  "logo": "logo.png",
+  "title": "title.png",
   "screenshots": [
     {
-      "path": "screenshot.png",
-      "label": "The treasure chest on its turntable among crates and trees"
+      "path": "screenshot-1.png",
+      "label": "The chest open, full of gold coins"
+    },
+    {
+      "path": "screenshot-2.png",
+      "label": "The turntable swinging round past the crates"
+    },
+    {
+      "path": "screenshot-3.png",
+      "label": "Behind the stacked crates"
+    },
+    {
+      "path": "screenshot-4.png",
+      "label": "Coming back round to the open chest"
     }
   ]
 }
